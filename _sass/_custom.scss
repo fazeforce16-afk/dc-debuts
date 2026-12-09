@@ -13,8 +13,17 @@ $rust: #A9481F;
 $display: "Bebas Neue", "Arial Narrow", Arial, sans-serif;
 $accent: "Fraunces", Georgia, serif;
 
+// Page scale: on laptops and desktops the whole site renders at about 75%
+// of the browser default, so more fits on screen. Phones keep full size.
+@media (min-width: 992px) {
+  html { font-size: 75%; }
+}
+
+// Page background: soft peach with a faint navy halftone dot pattern
 body {
-  background-color: $cream;
+  background-color: #F4E4D4;
+  background-image: radial-gradient(rgba(31, 58, 99, 0.09) 1.3px, transparent 1.6px);
+  background-size: 18px 18px;
 }
 
 // Headings: tall poster lettering
@@ -70,7 +79,7 @@ a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
 // Cards
 .card {
-  background-color: #FFFFFF;
+  background-color: #FFFBF6;
   border: 1px solid rgba(31, 58, 99, 0.15);
   border-top: 5px solid $navy;
   border-radius: 10px;
@@ -109,9 +118,10 @@ a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
   background: rgba(19, 35, 63, 0.85);
   border-radius: 8px;
   padding: 0.6rem 1rem;
-  left: 20%;
-  right: 20%;
-  bottom: 1.8rem;
+  left: 25%;
+  right: 25%;
+  bottom: 2.4rem;
+  padding: 0.4rem 0.8rem;
 }
 #imageCarousel .carousel-item-title {
   font-family: $display;
@@ -131,3 +141,7 @@ footer.bg-dark {
 }
 footer h2 a { font-family: $display; letter-spacing: 0.06em; }
 footer .nav-link.active { background-color: $navy !important; }
+
+// Item page and browse thumbnails sit on navy so covers stand out
+.card-img-top { background-color: $navy-deep; padding: 0.5rem; }
+.carousel-indicators [data-bs-target] { background-color: $peach; }

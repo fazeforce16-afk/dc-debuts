@@ -7,14 +7,16 @@ layout: page
   <div class="col-md-8">
 
     {% include index/description.html %}
-    {% include index/carousel.html title="From the Collection" height="520" %}
+    {% include index/carousel.html title="From the Collection" height="420" %}
   
   </div>
   <div class="col-md-4">  
 
     {% include index/time.html %}
 
-    {% include index/featured-terms.html field="subject" title="Explore by Subject" btn-color="primary" %}
+    {% include index/featured-terms.html field="character" title="Explore by Character" btn-color="primary" max=14 %}
+
+    {% include index/featured-terms.html field="subject" title="Explore by Subject" btn-color="outline-secondary" max=8 %}
 
 
     {% include index/objects.html %}

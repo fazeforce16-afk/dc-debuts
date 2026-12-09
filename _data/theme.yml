@@ -10,7 +10,7 @@
 # use either an objectid (from an item in this collect), a relative location of an image in this repo (ex. /assets/img/feature.jpg), or a full url to an image elsewhere
 featured-image: /objects/dcd-banner.jpg
 # optional: add extra padding around collection title for a larger image feature. 
-home-title-y-padding: 11em # Default is 8em
+home-title-y-padding: 9em # Default is 8em
 # optional: change position of background image, center, top, bottom
 home-banner-image-position: # Default is center
 
@@ -59,9 +59,9 @@ year-nav-increment: 5 # set increments when auto gen nav years
 #
 # add metadata fields for export in data downloads (tip: paste in first row of csv)
 # comma delimited list, reference url is automatic
-metadata-export-fields: "title,creator,date,description,subject,location,latitude,longitude,source,identifier,type,format,language,rights,rightsstatement"
+metadata-export-fields: "title,creator,date,character,description,subject,publisher,source,type,format,language,rights"
 # generate a facets list for given fields, comma delimited
-metadata-facets-fields: "subject,creator,format"
+metadata-facets-fields: "subject,character,creator"
 
 ##########
 # COMPOUND OBJECTS
@@ -94,7 +94,7 @@ navbar-background: bg-primary
 bootswatch: # leave blank or comment out for plain bootstrap
 
 # THEME FONTS
-base-font-size: 1.1em
+base-font-size: 1.15em
 text-color: "#1B2238"
 link-color: "#A9481F"
 base-font-family: '"Work Sans", "Helvetica Neue", Arial, sans-serif'

@@ -22,10 +22,10 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
 # title of site appears in banner
 title: DC DEBUTS
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: First appearances of DC's heroes, 1938–1960
+tagline: First appearances and defining issues of DC's heroes, 1938–2025
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: A small digital archive of 13 comic books that introduced DC's best-known characters, asking one question of every cover. Did the new hero make it?
+description: A digital archive of 34 DC comic books, pairing the first appearance of each major hero with issues that later defined them, from Superman in 1938 to DC's Absolute Universe in 2025.
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
 author: Vedant Mistry
 
