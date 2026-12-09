@@ -29,7 +29,7 @@ A cover is a form of *paratext*: material that surrounds a work and shapes how r
 
 Across both eras, every debut that missed the cover was a backup feature. Golden Age publishers often slipped new heroes into the back of the book and let the cover sell someone else. By the late 1950s, DC had built formats that put the new hero on the cover from the first issue. The defining issues extend the story: by the 1980s and 1990s, covers like Superman's torn cape in *Superman* #75 were events in their own right.
 
-Browse the **Subjects** page by "Debut on cover" or "Debut not on cover," by era, or by "First appearance," "Defining issue" and "Absolute Universe."
+Test yourself on the **Cover Quiz**, or browse the **Subjects** page by "Debut on cover" or "Debut not on cover," by era, or by "First appearance," "Defining issue" and "Absolute Universe."
 
 ### Methods and standards
 
