@@ -18,25 +18,25 @@ Use the **Timeline** to follow the whole span, or **Characters** to see one hero
 
 ### Research question
 
-What do the covers of these debut issues show about how DC sold brand-new heroes, and did that change between the Golden Age (1938–1941) and the Silver Age (1956–1960)?
+What do the covers of these debut issues show about how DC sold brand-new heroes, and did that change between the Golden Age (1938–1941) and the Silver Age (1955–1960)?
 
-A cover is a form of *paratext*: material that surrounds a work and shapes how readers approach it (Genette). For a new character, the cover is the first advertisement. So for each first appearance from 1938 to 1960, this archive asks one checkable question: **does the character who debuts inside appear on the cover?**
+A cover is a kind of *paratext*, which is the material around a work that shapes how readers approach it (Genette). For a new character, the cover is basically the first ad. So for each first appearance from 1938 to 1960, I asked one simple question: **does the character who debuts inside appear on the cover?**
 
 ### What the first appearances show
 
 - **Golden Age (9 issues):** 6 debuts appear on the cover and 3 do not. The three that don't (the Joker and Catwoman in *Batman* #1, Aquaman and Green Arrow in *More Fun Comics* #73, and Wonder Woman in *All Star Comics* #8) all debuted as backup or secondary features. The cover went to an established star instead.
 - **Silver Age (5 issues):** 4 debuts appear on the cover. Three came from tryout titles (*Showcase* and *The Brave and the Bold*), which were designed to test new characters, and Supergirl shares the cover with Superman. The exception is the Martian Manhunter (1955), often counted as the first Silver Age hero, who debuted as a backup in *Detective Comics* under a Batman cover.
 
-Across both eras, every debut that missed the cover was a backup feature. Golden Age publishers often slipped new heroes into the back of the book and let the cover sell someone else. By the late 1950s, DC had built formats that put the new hero on the cover from the first issue. The defining issues extend the story: by the 1980s and 1990s, covers like Superman's torn cape in *Superman* #75 were events in their own right.
+In both eras, every debut that missed the cover was a backup story. In the Golden Age, new heroes were often put in the back of the book while the cover sold someone more famous. By the late 1950s, DC had tryout comics that put the new hero on the cover from the start. Later on, some covers became big events of their own, like Superman's torn cape on *Superman* #75.
 
-Test yourself on the **Cover Quiz**, or browse the **Subjects** page by "Debut on cover" or "Debut not on cover," by era, or by "First appearance," "Defining issue" and "Absolute Universe."
+Test yourself on the **fun quiz!**, or browse the **Subjects** page by "Debut on cover" or "Debut not on cover," by era, or by "First appearance," "Defining issue" and "Absolute Universe."
 
 ### Methods and standards
 
 - Built with [CollectionBuilder-GH](https://collectionbuilder.github.io/), an open-source static-site tool hosted free on GitHub Pages.
 - Metadata is based on Dublin Core fields (title, creator, date, subject, description, publisher, rights, type, format, language), plus a custom *character* field. Dates use ISO 8601 format (YYYY-MM or YYYY).
 - Issue data was checked against the [Grand Comics Database](https://www.comics.org/) (GCD), a volunteer-built index of comics.
-- The full metadata can be downloaded from the **Data** page as CSV or JSON.
+- You can download all of the metadata from the **Data** page as a CSV or JSON file.
 
 ### Rights
 

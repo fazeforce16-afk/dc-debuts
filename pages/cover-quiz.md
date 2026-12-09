@@ -1,12 +1,12 @@
 ---
-title: Cover Quiz
+title: fun quiz!
 layout: page
 permalink: /cover-quiz.html
 ---
 
 ## Did the New Hero Make the Cover?
 
-This archive asks one question of every debut from 1938 to 1960: **does the character who debuts inside appear on the cover?** Now it's your turn. Look at each cover, decide, and see how you compare with DC's editors.
+For every debut from 1938 to 1960, I asked one question: **does the new character appear on the cover?** Now you try. Look at each cover, make your guess, and see if you get it right.
 
 {% assign quiz = site.data[site.metadata] | where_exp: "item", "item.subject contains 'Debut'" %}
 

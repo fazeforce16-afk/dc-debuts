@@ -7,4 +7,4 @@ cloud-fields: character
 
 ## Browse by Character
 
-Each name links to every issue in the archive for that character: their first appearance and, for most heroes, a later issue that defined them. Larger names appear in more issues.
+Click a name to see every issue for that character, usually their first appearance plus the issues that later defined them. Bigger names show up in more issues.
