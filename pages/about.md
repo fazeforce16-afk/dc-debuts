@@ -6,12 +6,12 @@ permalink: /about.html
 
 ## About DC Debuts
 
-**DC Debuts** is a digital archive of 34 DC comic books. It pairs the first appearance of each major hero with issues that later defined them, from Superman in *Action Comics* #1 (1938) to DC's Absolute Universe relaunches in 2024 and 2025. It was built by Vedant Mistry as the final project for DH 200 / ENGL 285 at the University of Tennessee, Knoxville.
+**DC Debuts** is a digital archive of 40 DC comic books. It pairs the first appearance of each major hero with issues that later defined them, from Superman in *Action Comics* #1 (1938) to DC's Absolute Universe relaunches in 2024 and 2025. It was built by Vedant Mistry as the final project for DH 200 / ENGL 285 at the University of Tennessee, Knoxville.
 
 The collection has two parts:
 
-- **First appearances (15 issues):** the issues where Superman, Batman, Wonder Woman, the Flash, Green Lantern, the Martian Manhunter, the Justice League and others first appeared, plus Harley Quinn's first comic in 1993.
-- **Defining issues (15 issues, 1961–2011):** later issues that changed how readers saw those characters, such as *Batman: Year One*, the death of Superman, and *All-Star Superman*.
+- **First appearances (18 issues):** the issues where Superman, Batman, Wonder Woman, the Flash, Green Lantern, the Martian Manhunter, the Justice League and others first appeared, plus later debuts such as Batgirl (1967), John Stewart (1971), the New Teen Titans (1980) and Harley Quinn's first comic (1993).
+- **Defining issues (18 issues, 1961–2011):** later issues that changed how readers saw those characters, such as *Batman: Year One*, the death of Superman, *Kingdom Come*, and *All-Star Superman*.
 - **The Absolute Universe (4 issues, 2024–2025):** DC's newest reinventions of Batman, Wonder Woman, Superman, the Flash and the Martian Manhunter. (*Absolute Batman* #1 is counted as a defining issue.)
 
 Use the **Timeline** to follow the whole span, or **Characters** to see one hero's debut beside their defining moment.
