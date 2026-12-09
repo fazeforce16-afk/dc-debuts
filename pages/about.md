@@ -40,7 +40,7 @@ Browse the **Subjects** page by "Debut on cover" or "Debut not on cover," by era
 
 ### Rights
 
-All cover art is © DC Comics. Covers are shown as small, low-resolution images for nonprofit educational use only. The homepage banner is a collage made from the archive's own cover images. Metadata descriptions were written for this project.
+This is a student project and is not affiliated with or endorsed by DC Comics. The DC logo and all cover art are © and ™ DC Comics. Covers are shown as small, low-resolution images for nonprofit educational use only. The homepage banner is a collage made from the archive's own cover images. Metadata descriptions were written for this project.
 
 ### Sources
 

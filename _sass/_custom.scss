@@ -145,3 +145,18 @@ footer .nav-link.active { background-color: $navy !important; }
 // Item page and browse thumbnails sit on navy so covers stand out
 .card-img-top { background-color: $navy-deep; padding: 0.5rem; }
 .carousel-indicators [data-bs-target] { background-color: $peach; }
+
+// DC logo in the top-right corner of every page
+.dc-corner-logo img { height: 84px; width: auto; transition: transform 0.15s ease; }
+.dc-corner-logo:hover img { transform: scale(1.05); }
+#home-banner > .dc-corner-logo {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+  z-index: 2;
+}
+#home-banner > .dc-corner-logo img { height: 120px; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.45)); }
+@media (max-width: 576px) {
+  #home-banner > .dc-corner-logo img { height: 64px; }
+  .dc-corner-logo img { height: 56px; }
+}
