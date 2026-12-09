@@ -179,3 +179,26 @@ footer .nav-link.active { background-color: $navy !important; }
 // Then and Now sliders
 .compare-wrap { max-width: 460px; margin-left: auto; margin-right: auto; }
 .compare-wrap .juxtapose { border-radius: 8px; overflow: hidden; box-shadow: 0 6px 18px rgba(19, 35, 63, 0.15); }
+
+// Slideshow: comic cover wall behind the covers instead of solid navy
+#imageCarousel {
+  background-image: linear-gradient(rgba(19, 35, 63, 0.72), rgba(19, 35, 63, 0.72)), url('../../objects/dcd-banner.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+// Footer: cover wall that slowly scrolls sideways
+footer.bg-dark {
+  background-image: linear-gradient(rgba(19, 35, 63, 0.86), rgba(19, 35, 63, 0.86)), url('../../objects/dcd-banner.jpg') !important;
+  background-size: auto, auto 140%;
+  background-repeat: no-repeat, repeat-x;
+  background-position: 0 0, 0 40%;
+  animation: footer-drift 90s linear infinite;
+}
+@keyframes footer-drift {
+  from { background-position: 0 0, 0 40%; }
+  to { background-position: 0 0, -2880px 40%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  footer.bg-dark { animation: none; }
+}
