@@ -182,7 +182,7 @@ footer .nav-link.active { background-color: $navy !important; }
 
 // Slideshow: comic cover wall behind the covers instead of solid navy
 #imageCarousel {
-  background-image: linear-gradient(rgba(19, 35, 63, 0.72), rgba(19, 35, 63, 0.72)), url('../../objects/dcd-banner.jpg') !important;
+  background-image: linear-gradient(rgba(19, 35, 63, 0.72), rgba(19, 35, 63, 0.72)), url('../../objects/dcd-tile.jpg') !important;
   background-size: cover !important;
   background-position: center !important;
 }
@@ -193,7 +193,7 @@ footer.bg-dark {
   background-image:
     linear-gradient(rgba(19, 35, 63, 0.80), rgba(19, 35, 63, 0.80)),
     url('../../assets/img/footer.gif'),
-    url('../../objects/dcd-banner.jpg') !important;
+    url('../../objects/dcd-tile.jpg') !important;
   background-size: auto, cover, auto 400px;
   background-repeat: no-repeat, no-repeat, repeat-x;
   background-position: 0 0, center, 0 40%;
@@ -218,14 +218,15 @@ footer.bg-dark {
 
 // Home page banner: drifting cover wall
 #home-banner {
-  background-size: auto 600px !important;
-  background-repeat: repeat-x !important;
-  background-position: 0 center !important;
+  background-image: linear-gradient(rgba(19, 35, 63, 0.45), rgba(19, 35, 63, 0.45)), url('../../objects/dcd-tile.jpg') !important;
+  background-size: auto, auto 600px !important;
+  background-repeat: no-repeat, repeat-x !important;
+  background-position: 0 0, 0 center !important;
   animation: home-drift 86s linear infinite;
 }
 @keyframes home-drift {
-  from { background-position: 0 center; }
-  to { background-position: -1728px center; }
+  from { background-position: 0 0, 0 center; }
+  to { background-position: 0 0, -1728px center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
