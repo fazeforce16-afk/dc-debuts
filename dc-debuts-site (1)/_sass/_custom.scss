@@ -1,0 +1,162 @@
+// DC Debuts: navy and pastel orange theme
+// Fonts are loaded in _data/theme.yml (font-cdn): Bebas Neue for headings,
+// Fraunces italic for small accents, Work Sans for body text.
+
+$navy-deep: #13233F;
+$navy: #1F3A63;
+$navy-soft: #5C6B8A;
+$peach: #F7B58C;
+$peach-light: #FCE9DA;
+$cream: #FFF9F3;
+$rust: #A9481F;
+
+$display: "Bebas Neue", "Arial Narrow", Arial, sans-serif;
+$accent: "Fraunces", Georgia, serif;
+
+// Page scale: on laptops and desktops the whole site renders at about 75%
+// of the browser default, so more fits on screen. Phones keep full size.
+@media (min-width: 992px) {
+  html { font-size: 75%; }
+}
+
+// Page background: soft peach with a faint navy halftone dot pattern
+body {
+  background-color: #F4E4D4;
+  background-image: radial-gradient(rgba(31, 58, 99, 0.09) 1.3px, transparent 1.6px);
+  background-size: 18px 18px;
+}
+
+// Headings: tall poster lettering
+h1, h2, h3, h4, .h1, .h2, .h3, .h4, .h5, .card-title, .card-header {
+  font-family: $display;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: $navy-deep;
+}
+h1, .h1 { font-size: 3.2rem; }
+h2, .h2 { font-size: 2.4rem; }
+.card-title, .card-header { font-size: 1.6rem; }
+
+a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+// Home banner
+#home-title-box .bg-dark {
+  background-color: rgba(19, 35, 63, 0.78) !important;
+  border-top: 4px solid $peach;
+  border-bottom: 4px solid $peach;
+  padding: 1.4rem 1rem !important;
+}
+#home-title-box h1 {
+  font-family: $display;
+  font-size: clamp(3.5rem, 8vw, 6.5rem);
+  letter-spacing: 0.06em;
+  color: $cream;
+  margin-bottom: 0.2rem;
+}
+#home-title-box p {
+  font-family: $accent;
+  font-style: italic;
+  font-size: 1.35rem;
+  color: $peach;
+}
+
+// Navigation
+.navbar {
+  background-color: $navy-deep !important;
+  border-bottom: 4px solid $peach;
+}
+.navbar .nav-link {
+  font-family: $display;
+  font-size: 1.35rem;
+  letter-spacing: 0.08em;
+  color: $peach-light !important;
+  padding-left: 0.9rem !important;
+  padding-right: 0.9rem !important;
+}
+.navbar .nav-link:hover, .navbar .nav-link.active {
+  color: $peach !important;
+}
+
+// Cards
+.card {
+  background-color: #FFFBF6;
+  border: 1px solid rgba(31, 58, 99, 0.15);
+  border-top: 5px solid $navy;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(19, 35, 63, 0.08);
+}
+.card-header {
+  background-color: $peach-light;
+  border-bottom: none;
+}
+
+// Buttons and subject tags
+.btn { border-radius: 999px; font-weight: 500; }
+.btn-primary { color: $cream; }
+.btn-secondary, .btn-sm.btn-secondary {
+  background-color: $peach-light;
+  border-color: $peach;
+  color: $navy-deep;
+}
+.btn-secondary:hover {
+  background-color: $peach;
+  border-color: $peach;
+  color: $navy-deep;
+}
+.btn-outline-secondary {
+  color: $navy;
+  border-color: $navy-soft;
+}
+
+// Carousel: show whole covers on a navy stage
+#imageCarousel {
+  background-color: $navy-deep !important;
+  border-radius: 10px;
+}
+#imageCarousel img { object-fit: contain; }
+#imageCarousel .carousel-caption {
+  background: rgba(19, 35, 63, 0.85);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  left: 25%;
+  right: 25%;
+  bottom: 2.4rem;
+  padding: 0.4rem 0.8rem;
+}
+#imageCarousel .carousel-item-title {
+  font-family: $display;
+  font-size: 1.6rem;
+  letter-spacing: 0.05em;
+}
+
+// Cover thumbnails on browse and item pages
+.card img, .img-fluid {
+  border-radius: 4px;
+}
+
+// Footer
+footer.bg-dark {
+  background-color: $navy-deep !important;
+  border-top: 4px solid $peach;
+}
+footer h2 a { font-family: $display; letter-spacing: 0.06em; }
+footer .nav-link.active { background-color: $navy !important; }
+
+// Item page and browse thumbnails sit on navy so covers stand out
+.card-img-top { background-color: $navy-deep; padding: 0.5rem; }
+.carousel-indicators [data-bs-target] { background-color: $peach; }
+
+// DC logo in the top-right corner of every page
+.dc-corner-logo img { height: 84px; width: auto; transition: transform 0.15s ease; }
+.dc-corner-logo:hover img { transform: scale(1.05); }
+#home-banner > .dc-corner-logo {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+  z-index: 2;
+}
+#home-banner > .dc-corner-logo img { height: 120px; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.45)); }
+@media (max-width: 576px) {
+  #home-banner > .dc-corner-logo img { height: 64px; }
+  .dc-corner-logo img { height: 56px; }
+}

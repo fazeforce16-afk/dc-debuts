@@ -1,0 +1,12 @@
+field,display_name,browse_link,external_link
+title,Title,
+character,Character,true
+date,Cover Date,
+creator,Creators,
+description,About This Issue,
+subject,Subjects,true
+publisher,Publisher,
+source,Source,
+type,Type,
+format,Format,
+rights,Rights,
