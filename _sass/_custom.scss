@@ -160,3 +160,18 @@ footer .nav-link.active { background-color: $navy !important; }
   #home-banner > .dc-corner-logo img { height: 64px; }
   .dc-corner-logo img { height: 56px; }
 }
+
+// Cover-wall background on the header of every page except home
+#page-banner {
+  background-size: cover;
+  background-position: center 30%;
+  background-color: #13233F;
+  border-bottom: 1px solid rgba(247, 181, 140, 0.4);
+  padding: 0.6rem 0;
+}
+#page-banner #title h1 a { color: #FFF9F3 !important; text-decoration: none; }
+#page-banner #title p {
+  color: #F7B58C;
+  font-family: "Fraunces", Georgia, serif;
+  font-style: italic;
+}
