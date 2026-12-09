@@ -187,18 +187,47 @@ footer .nav-link.active { background-color: $navy !important; }
   background-position: center !important;
 }
 
-// Footer: cover wall that slowly scrolls sideways
+// Footer: optional DC animated GIF (assets/img/footer.gif) over a slowly drifting cover wall.
+// If footer.gif is not uploaded, only the drifting cover wall shows.
 footer.bg-dark {
-  background-image: linear-gradient(rgba(19, 35, 63, 0.86), rgba(19, 35, 63, 0.86)), url('../../objects/dcd-banner.jpg') !important;
-  background-size: auto, auto 140%;
-  background-repeat: no-repeat, repeat-x;
-  background-position: 0 0, 0 40%;
-  animation: footer-drift 90s linear infinite;
+  background-image:
+    linear-gradient(rgba(19, 35, 63, 0.80), rgba(19, 35, 63, 0.80)),
+    url('../../assets/img/footer.gif'),
+    url('../../objects/dcd-banner.jpg') !important;
+  background-size: auto, cover, auto 400px;
+  background-repeat: no-repeat, no-repeat, repeat-x;
+  background-position: 0 0, center, 0 40%;
+  animation: footer-drift 58s linear infinite;
 }
 @keyframes footer-drift {
-  from { background-position: 0 0, 0 40%; }
-  to { background-position: 0 0, -2880px 40%; }
+  from { background-position: 0 0, center, 0 40%; }
+  to { background-position: 0 0, center, -1152px 40%; }
 }
+
+// Top header on inner pages: the same drifting cover wall
+#page-banner {
+  background-size: auto, auto 360px !important;
+  background-repeat: no-repeat, repeat-x !important;
+  background-position: 0 0, 0 30% !important;
+  animation: header-drift 52s linear infinite;
+}
+@keyframes header-drift {
+  from { background-position: 0 0, 0 30%; }
+  to { background-position: 0 0, -1037px 30%; }
+}
+
+// Home page banner: drifting cover wall
+#home-banner {
+  background-size: auto 600px !important;
+  background-repeat: repeat-x !important;
+  background-position: 0 center !important;
+  animation: home-drift 86s linear infinite;
+}
+@keyframes home-drift {
+  from { background-position: 0 center; }
+  to { background-position: -1728px center; }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  footer.bg-dark { animation: none; }
+  footer.bg-dark, #page-banner, #home-banner { animation: none; }
 }
