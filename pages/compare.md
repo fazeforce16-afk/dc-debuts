@@ -22,6 +22,4 @@ Drag the slider to compare a hero's first cover with a later issue that defined 
 </div>
 {% endfor %}
 
-These sliders were made with [JuxtaposeJS](https://juxtapose.knightlab.com/) from Northwestern University's Knight Lab.
-
 <script src="https://cdn.knightlab.com/libs/juxtapose/latest/js/juxtapose.min.js"></script>
